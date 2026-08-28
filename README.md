@@ -77,8 +77,7 @@ For an example repository, see [ReVanced Patches](https://github.com/revanced/re
 To start using this template, follow these steps:
 
 1. [Create a new repository using this template](https://github.com/new?template_name=revanced-patches-template&template_owner=ReVanced)
-2. Set up the [build.gradle.kts](patches/build.gradle.kts) file (Specifically, the [group of the project](patches/build.gradle.kts#L1),
-and the [About](patches/build.gradle.kts#L5-L11))
+2. Set up the [build.gradle.kts](patches/build.gradle.kts) file (Specifically, the [group of the project](patches/build.gradle.kts#L1), and the [About](patches/build.gradle.kts#L5-L11))
 3. Update dependencies in the [libs.versions.toml](gradle/libs.versions.toml) file
 4. [Create a pass-phrased GPG master key and subkey](https://mikeross.xyz/create-gpg-key-pair-with-subkeys/)
    1. Add the private key as a secret named [GPG_PRIVATE_KEY](.github/workflows/release.yml#L52) to your repository
@@ -92,6 +91,19 @@ that are included in the repository), the [issue templates](.github/ISSUE_TEMPLA
 [^1]: [Example README.md file](https://github.com/ReVanced/revanced-patches/blob/main/README.md)
 [^2]: [Example issue templates](https://github.com/ReVanced/revanced-patches/tree/main/.github/ISSUE_TEMPLATE)
 [^3]: [Example contribution guidelines](https://github.com/ReVanced/revanced-patches/blob/main/CONTRIBUTING.md)
+
+## 📺 Android TV patches
+
+This repository contains a ReVanced patch set that adapts the standard mobile
+YouTube ReVanced client for Android TV / Google TV:
+
+- `Android TV launcher integration` adds a `LEANBACK_LAUNCHER` alias, a TV banner
+  and television feature declarations.
+- `Android TV D-pad navigation` adds logical D-pad focus, D-pad activation and a
+  visible focus indicator.
+
+See [docs/TV_PATCHES.md](docs/TV_PATCHES.md) for the reverse-engineered facts, the
+patch design, and the reproducible build/apply workflow.
 
 ## 🔘 Optional steps
 

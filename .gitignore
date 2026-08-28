@@ -127,3 +127,14 @@ node_modules/
 
 # Ignore IDEA files
 .idea/
+
+# Local reverse-engineering inputs/outputs.
+inputs/
+outputs/
+
+# Local generated analysis.
+jadx-out/
+apktool-out/
+
+# Local ADB runtime screen dumps.
+debug/

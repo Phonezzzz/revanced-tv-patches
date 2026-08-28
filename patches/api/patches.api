@@ -1,4 +1,8 @@
-public final class app/revanced/patches/example/ExamplePatchKt {
-	public static final fun getExamplePatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+public final class app/revanced/patches/tv/dpad/DpadFocusPatchKt {
+	public static final fun getDpadFocusPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/tv/launcher/TvLauncherPatchKt {
+	public static final fun getTvLauncherPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
 }
 
